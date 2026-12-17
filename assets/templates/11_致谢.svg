@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="ending" font-family="Microsoft YaHei">
+  <image id="bg-photo" data-pptx-role="background" href="../images/campus_bg.png" x="0" y="-60" width="1280" height="820" preserveAspectRatio="xMidYMid slice"/>
+  <path id="thanks-mask" data-pptx-role="decoration" d="M 0 0 L 560 0 C 660 150 655 330 590 450 C 525 560 450 615 475 720 L 0 720 Z" fill="#FFFFFF" fill-opacity="0.88"/>
+  <path id="thanks-mask-edge" data-pptx-role="decoration" d="M 560 0 C 660 150 655 330 590 450 C 525 560 450 615 475 720" fill="none" stroke="#3E6EA8" stroke-width="4" stroke-linecap="round"/>
+  <path id="thanks-mask-echo" data-pptx-role="decoration" d="M 574 0 C 674 150 669 330 604 450 C 539 560 464 615 489 720" fill="none" stroke="#A9C6E8" stroke-width="2.5" stroke-opacity="0.65" stroke-linecap="round"/>
+  <image id="brand-logo" data-pptx-role="logo" href="../images/upc_logo.png" x="84" y="64" width="240" height="60"/>
+  <g id="thanks-title" data-pptx-bounds="80 260 560 224">
+    <rect x="90" y="268" width="56" height="6" rx="3" fill="#E8930C"/>
+    <text x="90" y="316" font-size="24" letter-spacing="6" fill="#33517A">班委竞选演讲</text>
+    <text x="88" y="408" font-size="76" font-weight="bold" fill="#0B3866">谢谢观看</text>
+    <text x="90" y="470" font-size="26" fill="#44546E">恳请投出您宝贵的一票</text>
+  </g>
+  <g id="thanks-info" data-pptx-bounds="84 572 374 70">
+    <rect x="90" y="580" width="170" height="56" rx="10" fill="#FFFFFF" fill-opacity="0.92" stroke="#0B3866" stroke-width="1.5"/>
+    <text x="106" y="616" font-size="22" fill="#0B3866">竞选人：xxx</text>
+    <rect x="280" y="580" width="170" height="56" rx="10" fill="#FFFFFF" fill-opacity="0.92" stroke="#0B3866" stroke-width="1.5"/>
+    <text x="296" y="616" font-size="22" fill="#0B3866">班级：xxx</text>
+  </g>
+</svg>
