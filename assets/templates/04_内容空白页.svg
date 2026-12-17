@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <rect id="accent" data-pptx-role="decoration" x="120" y="290" width="56" height="6" rx="3" fill="#E8930C"/>
+  <g id="section-mark" data-pptx-bounds="110 310 660 140">
+    <text x="120" y="342" font-size="22" letter-spacing="6" fill="#33517A">第一部分 · 壹</text>
+    <text x="118" y="418" font-size="54" font-weight="bold" fill="#0B3866">自我介绍</text>
+  </g>
+  <g id="page-num" data-pptx-bounds="1020 668 150 30">
+    <text x="1160" y="688" font-size="16" fill="#9AA7B8" text-anchor="end">04 / 11</text>
+  </g>
+</svg>
