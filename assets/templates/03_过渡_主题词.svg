@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <image id="bg-photo" data-pptx-role="background" href="../images/campus_bg.png" x="0" y="-60" width="1280" height="820" preserveAspectRatio="xMidYMid slice"/>
+  <rect id="divider-veil" data-pptx-role="decoration" x="0" y="0" width="1280" height="720" fill="#0B3866" fill-opacity="0.85"/>
+  <g id="divider-mark" data-pptx-bounds="280 170 720 400">
+    <text x="640" y="250" font-size="88" letter-spacing="14" fill="#FFFFFF" fill-opacity="0.28" text-anchor="middle">PART 01</text>
+    <text x="640" y="430" font-size="150" font-weight="bold" fill="#FFFFFF" text-anchor="middle">初见</text>
+    <text x="852" y="322" font-size="30" fill="#E8930C">✦</text>
+    <text x="428" y="452" font-size="20" fill="#E8930C">✦</text>
+    <rect x="460" y="486" width="360" height="76" rx="38" fill="#E8930C"/>
+    <text x="640" y="536" font-size="32" font-weight="bold" fill="#FFFFFF" text-anchor="middle">自我介绍</text>
+  </g>
+</svg>
