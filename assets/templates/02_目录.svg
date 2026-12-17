@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="toc" font-family="Microsoft YaHei">
+  <defs>
+    <clipPath id="clip-card-1"><path d="M 80 372 Q 205 312 330 372 L 330 740 L 80 740 Z"/></clipPath>
+    <clipPath id="clip-card-2"><path d="M 370 312 Q 495 252 620 312 L 620 740 L 370 740 Z"/></clipPath>
+    <clipPath id="clip-card-3"><path d="M 660 336 Q 785 276 910 336 L 910 740 L 660 740 Z"/></clipPath>
+    <clipPath id="clip-card-4"><path d="M 950 296 Q 1075 236 1200 296 L 1200 740 L 950 740 Z"/></clipPath>
+  </defs>
+
+  <image id="toc-bg" data-pptx-role="background" href="../images/campus_bg.png" x="0" y="-60" width="1280" height="820" preserveAspectRatio="xMidYMid slice"/>
+  <rect id="toc-veil" data-pptx-role="decoration" x="0" y="0" width="1280" height="720" fill="#FFFFFF" fill-opacity="0.84"/>
+
+  <image id="brand-logo" data-pptx-role="logo" href="../images/upc_logo.png" x="84" y="64" width="240" height="60"/>
+
+  <g id="toc-title" data-pptx-bounds="80 130 520 120">
+    <text x="90" y="216" font-size="72" font-weight="bold" fill="#0B3866" letter-spacing="10">目录</text>
+    <text x="268" y="212" font-size="30" fill="#0B3866" letter-spacing="5">CONTENT</text>
+    <rect x="92" y="240" width="360" height="5" rx="2.5" fill="#0B3866"/>
+  </g>
+
+  <g id="toc-card-1" data-pptx-bounds="80 342 250 378">
+    <image id="toc-photo-1" data-pptx-role="decoration" href="../images/season_spring.png" x="80" y="338" width="250" height="402" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-card-1)"/>
+    <path id="toc-tint-1" data-pptx-role="decoration" d="M 80 372 Q 205 312 330 372 L 330 740 L 80 740 Z" fill="#E89AA6" fill-opacity="0.55"/>
+    <text id="toc-link-1" x="205" y="470" font-size="30" font-weight="bold" fill="#FFFFFF" text-anchor="middle">自我介绍</text>
+    <circle id="toc-num-1" cx="205" cy="635" r="38" fill="#FFFFFF" fill-opacity="0.32"/>
+    <text x="205" y="648" font-size="34" font-weight="bold" fill="#FFFFFF" text-anchor="middle">壹</text>
+  </g>
+
+  <g id="toc-card-2" data-pptx-bounds="370 282 250 438">
+    <image id="toc-photo-2" data-pptx-role="decoration" href="../images/season_summer.png" x="370" y="278" width="250" height="462" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-card-2)"/>
+    <path id="toc-tint-2" data-pptx-role="decoration" d="M 370 312 Q 495 252 620 312 L 620 740 L 370 740 Z" fill="#2FA08C" fill-opacity="0.55"/>
+    <text id="toc-link-2" x="495" y="470" font-size="30" font-weight="bold" fill="#FFFFFF" text-anchor="middle">岗位理解</text>
+    <circle id="toc-num-2" cx="495" cy="635" r="38" fill="#FFFFFF" fill-opacity="0.32"/>
+    <text x="495" y="648" font-size="34" font-weight="bold" fill="#FFFFFF" text-anchor="middle">贰</text>
+  </g>
+
+  <g id="toc-card-3" data-pptx-bounds="660 306 250 414">
+    <image id="toc-photo-3" data-pptx-role="decoration" href="../images/season_autumn.png" x="660" y="302" width="250" height="438" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-card-3)"/>
+    <path id="toc-tint-3" data-pptx-role="decoration" d="M 660 336 Q 785 276 910 336 L 910 740 L 660 740 Z" fill="#E8823C" fill-opacity="0.55"/>
+    <text id="toc-link-3" x="785" y="470" font-size="30" font-weight="bold" fill="#FFFFFF" text-anchor="middle">我的优势</text>
+    <circle id="toc-num-3" cx="785" cy="635" r="38" fill="#FFFFFF" fill-opacity="0.32"/>
+    <text x="785" y="648" font-size="34" font-weight="bold" fill="#FFFFFF" text-anchor="middle">叁</text>
+  </g>
+
+  <g id="toc-card-4" data-pptx-bounds="950 266 250 454">
+    <image id="toc-photo-4" data-pptx-role="decoration" href="../images/season_winter.png" x="950" y="262" width="250" height="478" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-card-4)"/>
+    <path id="toc-tint-4" data-pptx-role="decoration" d="M 950 296 Q 1075 236 1200 296 L 1200 740 L 950 740 Z" fill="#D9C7A4" fill-opacity="0.55"/>
+    <text id="toc-link-4" x="1075" y="470" font-size="30" font-weight="bold" fill="#FFFFFF" text-anchor="middle">当选规划</text>
+    <circle id="toc-num-4" cx="1075" cy="635" r="38" fill="#FFFFFF" fill-opacity="0.32"/>
+    <text x="1075" y="648" font-size="34" font-weight="bold" fill="#FFFFFF" text-anchor="middle">肆</text>
+  </g>
+</svg>
